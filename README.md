@@ -1,1 +1,1 @@
-# origin-hyperearn
+# Virtuals HyprEarn
